@@ -1,0 +1,345 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg-dark: #0a0b10;
+    --bg-card: rgba(20, 22, 37, 0.6);
+    --border-color: rgba(255, 255, 255, 0.08);
+    --gold: #dfba73;
+    --gold-hover: #f3d498;
+    --text-primary: #f0f2f5;
+    --text-secondary: #9aa0b1;
+    --accent-red: #ff5e7e;
+    --accent-purple: #9c27b0;
+    --accent-blue: #00bcd4;
+    --accent-green: #4caf50;
+    --accent-gold: #ffb300;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--text-primary);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* Background animated stars/glow effect */
+.stars-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at 20% 30%, rgba(98, 0, 234, 0.15), transparent 40%),
+                radial-gradient(circle at 80% 70%, rgba(3, 218, 198, 0.1), transparent 45%);
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* Header */
+.catalog-header {
+    text-align: center;
+    padding: 4rem 2rem 2rem 2rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.8rem;
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 1.5rem;
+    color: var(--text-primary);
+}
+
+.header-icon {
+    font-size: 2rem;
+    background: linear-gradient(135deg, var(--gold), #fff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.gold-text {
+    background: linear-gradient(135deg, var(--gold), #ffdfa9);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-left: 0.3rem;
+}
+
+.catalog-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    letter-spacing: -0.5px;
+    background: linear-gradient(135deg, #ffffff 0%, #dcdcdc 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+    color: var(--text-secondary);
+    font-size: 1.15rem;
+    line-height: 1.6;
+    font-weight: 300;
+}
+
+/* Main Container & Grid */
+.catalog-container {
+    flex: 1;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 2.5rem;
+    justify-content: center;
+}
+
+/* Glassmorphic Cards */
+.card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    overflow: hidden;
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), 
+                box-shadow 0.4s ease, 
+                border-color 0.4s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(223, 186, 115, 0.4);
+    box-shadow: 0 15px 35px rgba(223, 186, 115, 0.08), 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Card Image Placeholder Visuals */
+.card-image {
+    height: 200px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Custom CSS representation of cover graphics since we are using CSS instead of external image dependencies */
+.boda-img {
+    background: linear-gradient(135deg, #faf6f0 0%, #eadace 100%);
+}
+.boda-img::before {
+    content: "囍";
+    font-size: 4.5rem;
+    color: rgba(212, 172, 13, 0.2);
+    font-family: 'Playfair Display', serif;
+}
+
+.xv-img {
+    background: linear-gradient(135deg, #2c1654 0%, #15092a 100%);
+}
+.xv-img::before {
+    content: "15";
+    font-size: 6rem;
+    color: rgba(255, 94, 126, 0.15);
+    font-weight: 800;
+    font-family: 'Outfit', sans-serif;
+}
+
+.baby-img {
+    background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+}
+.baby-img::before {
+    content: "🍼";
+    font-size: 4.5rem;
+    opacity: 0.4;
+}
+
+.grad-img {
+    background: linear-gradient(135deg, #101827 0%, #1f2937 100%);
+}
+.grad-img::before {
+    content: "🎓";
+    font-size: 5rem;
+    opacity: 0.15;
+}
+
+.bautizo-img {
+    background: linear-gradient(135deg, #f7f9fa 0%, #e8ecef 100%);
+}
+.bautizo-img::before {
+    content: "🕊️";
+    font-size: 4.5rem;
+    opacity: 0.45;
+}
+
+.badge {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    background: rgba(10, 11, 16, 0.75);
+    color: var(--text-primary);
+    padding: 0.4rem 0.8rem;
+    border-radius: 30px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.preview-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(10, 11, 16, 0.4);
+    opacity: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.3s ease;
+}
+
+.preview-overlay i {
+    font-size: 2.5rem;
+    color: #fff;
+    transform: scale(0.7);
+    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.card:hover .preview-overlay {
+    opacity: 1;
+}
+
+.card:hover .preview-overlay i {
+    transform: scale(1);
+}
+
+/* Card Content */
+.card-content {
+    padding: 1.8rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.card-content h3 {
+    font-size: 1.35rem;
+    font-weight: 700;
+    margin-bottom: 0.6rem;
+    color: #fff;
+}
+
+.card-desc {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin-bottom: 1.5rem;
+    font-weight: 300;
+}
+
+.features-list {
+    list-style: none;
+    margin-bottom: 1.8rem;
+    flex: 1;
+}
+
+.features-list li {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.features-list li i {
+    color: var(--gold);
+    font-size: 0.8rem;
+}
+
+/* Buttons */
+.card-actions {
+    display: flex;
+    gap: 0.8rem;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.8rem 1.5rem;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    flex: 1;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--gold) 0%, #cfa659 100%);
+    color: #12131a;
+    border: none;
+    box-shadow: 0 4px 15px rgba(223, 186, 115, 0.2);
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, var(--gold-hover) 0%, var(--gold) 100%);
+    box-shadow: 0 6px 20px rgba(223, 186, 115, 0.35);
+    transform: translateY(-2px);
+}
+
+/* Footer */
+.catalog-footer {
+    text-align: center;
+    padding: 3rem 2rem;
+    color: rgba(255, 255, 255, 0.35);
+    font-size: 0.85rem;
+    border-top: 1px solid var(--border-color);
+    background: rgba(10, 11, 16, 0.5);
+    backdrop-filter: blur(10px);
+}
+
+/* Responsive design adjustments */
+@media (max-width: 768px) {
+    .catalog-header {
+        padding: 2.5rem 1rem 1rem 1rem;
+    }
+    .catalog-header h1 {
+        font-size: 2.2rem;
+    }
+    .subtitle {
+        font-size: 1rem;
+    }
+    .catalog-container {
+        padding: 1rem;
+    }
+    .cards-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+}

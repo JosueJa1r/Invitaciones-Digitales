@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baby Shower de Mateo</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;600;700&family=Quicksand:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <!-- Style CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Bubbles Background Canvas -->
+    <canvas id="bubbleCanvas"></canvas>
+
+    <!-- HERO SECTION -->
+    <header class="hero-section">
+        <div class="cloud cloud-1"></div>
+        <div class="cloud cloud-2"></div>
+        <div class="hero-content" data-aos="zoom-out">
+            <span class="baby-announcement">¡Estamos esperando un bebé!</span>
+            <div class="carriage-icon-wrapper">
+                <i class="fa-solid fa-baby-carriage"></i>
+            </div>
+            <h1>Baby Shower de</h1>
+            <p class="baby-name">Mateo</p>
+            <p class="hero-date">Sábado, 14 de Noviembre de 2026</p>
+            <div class="scroll-arrow">
+                <i class="fa-solid fa-chevron-down"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- FRASE BIENVENIDA -->
+    <section class="welcome-section section-padding">
+        <div class="container text-center">
+            <div class="welcome-card" data-aos="fade-up">
+                <p class="welcome-text">
+                    "Un nuevo integrante llega a la familia para llenarnos de amor, pañales y sonrisas. Queremos celebrar junto a ti la próxima llegada de nuestro dulce bebé."
+                </p>
+                <p class="parents-sign">Con cariño, sus papás: Laura & Fernando</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CUÁNDO Y DÓNDE -->
+    <section class="info-section section-padding">
+        <div class="container text-center">
+            <h2 class="section-title" data-aos="fade-up">Fecha y Ubicación</h2>
+            
+            <div class="info-grid" data-aos="fade-up" data-aos-delay="150">
+                <div class="info-card">
+                    <i class="fa-solid fa-calendar-days card-icon"></i>
+                    <h3>Fecha y Hora</h3>
+                    <p class="bold-text">Sábado 14 de Noviembre</p>
+                    <p>A partir de las 16:30 hrs</p>
+                </div>
+                
+                <div class="info-card">
+                    <i class="fa-solid fa-house-chimney-window card-icon"></i>
+                    <h3>Lugar del Evento</h3>
+                    <p class="bold-text">Jardín Bonito</p>
+                    <p>Av. Acapulco #450, Col. San Miguel</p>
+                    <a href="https://maps.google.com" target="_blank" class="btn-map">
+                        <i class="fa-solid fa-map-pin"></i> Ver Ubicación
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUGERENCIA DE REGALOS (LLUVIA DE PAÑALES) -->
+    <section class="gifts-section section-padding">
+        <div class="container text-center">
+            <h2 class="section-title" data-aos="fade-up">Mesa de Regalos & Diaper Wishlist</h2>
+            <p class="gifts-desc" data-aos="fade-up" data-aos-delay="100">
+                Tu compañía es nuestro mejor regalo. Si deseas obsequiarnos algo para la llegada de Mateo, te sugerimos lo siguiente:
+            </p>
+
+            <div class="gifts-grid" data-aos="fade-up" data-aos-delay="200">
+                <!-- Pañales -->
+                <div class="gift-card">
+                    <i class="fa-solid fa-box-open diaper-icon"></i>
+                    <h3>Lluvia de Pañales</h3>
+                    <p>Agradecemos tu apoyo con pañales de cualquier marca.</p>
+                    <div class="diaper-sizes">
+                        <span>Talla M (Mediano)</span>
+                        <span>Talla G (Grande)</span>
+                        <span>Talla SG (Supergrande)</span>
+                    </div>
+                </div>
+
+                <!-- Tienda -->
+                <div class="gift-card">
+                    <i class="fa-solid fa-basket-shopping store-icon"></i>
+                    <h3>Mesa de Regalos</h3>
+                    <p>Tenemos una pequeña lista seleccionada en Bebé Confort.</p>
+                    <p>Evento ID: MATEOBABY2026</p>
+                    <a href="https://www.amazon.com" target="_blank" class="btn-store">Ver Mesa en Línea</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RSVP -->
+    <section class="rsvp-section section-padding">
+        <div class="container">
+            <div class="rsvp-container" data-aos="fade-up">
+                <h2 class="section-title text-center">Confirmar Asistencia</h2>
+                <p class="rsvp-sub text-center">Por favor, indícanos si podrás acompañarnos antes del 1 de Noviembre.</p>
+                
+                <form id="rsvpForm" class="rsvp-form">
+                    <div class="form-group">
+                        <label for="name">Tu Nombre</label>
+                        <input type="text" id="name" required placeholder="Ingresa tu nombre">
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="guests">Adultos que asisten</label>
+                            <select id="guests">
+                                <option value="1">1 Persona</option>
+                                <option value="2">2 Personas</option>
+                                <option value="3">3 Personas</option>
+                                <option value="4">4 Personas</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="status">¿Asistirás?</label>
+                            <select id="status">
+                                <option value="si">¡Sí, ahí estaré!</option>
+                                <option value="no">No podré asistir</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-submit">
+                        <i class="fa-brands fa-whatsapp"></i> Confirmar Asistencia
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="baby-footer text-center">
+        <p class="footer-msg">¡Te esperamos para celebrar la vida de Mateo!</p>
+        <div class="foot-hearts">
+            <i class="fa-solid fa-heart"></i>
+            <i class="fa-solid fa-heart"></i>
+            <i class="fa-solid fa-heart"></i>
+        </div>
+    </footer>
+
+    <!-- AOS JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>

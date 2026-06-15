@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestra Boda - Sofía & Alejandro</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@200;400;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS CSS for scroll animations -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <!-- Style CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Audio Player Panel -->
+    <div class="audio-container">
+        <button id="musicBtn" class="music-btn" aria-label="Reproducir música">
+            <i class="fa-solid fa-music"></i>
+            <span class="music-text">Música</span>
+        </button>
+        <!-- Royalty-free wedding piano background track -->
+        <audio id="bgMusic" loop src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"></audio>
+    </div>
+
+    <!-- HERO SECTION -->
+    <header class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content" data-aos="fade-up">
+            <span class="save-the-date">SAVE THE DATE</span>
+            <h1 class="couple-names">Sofía & Alejandro</h1>
+            <p class="hero-date">17 . Octubre . 2026</p>
+            <div class="scroll-down-arrow">
+                <i class="fa-solid fa-chevron-down"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- WELCOME TEXT & COUNTDOWN -->
+    <section class="countdown-section section-padding">
+        <div class="container text-center">
+            <span class="section-subtitle" data-aos="fade-up">¡Nos Casamos!</span>
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">La Cuenta Regresiva</h2>
+            <p class="intro-text" data-aos="fade-up" data-aos-delay="200">
+                El amor no se busca, se encuentra. Y nosotros nos encontramos para caminar juntos toda la vida. Acompáñanos a celebrar nuestro gran día.
+            </p>
+            <div id="countdown" class="countdown-grid" data-aos="zoom-in" data-aos-delay="300">
+                <div class="countdown-item">
+                    <span id="days" class="number">00</span>
+                    <span class="label">Días</span>
+                </div>
+                <div class="countdown-item">
+                    <span id="hours" class="number">00</span>
+                    <span class="label">Horas</span>
+                </div>
+                <div class="countdown-item">
+                    <span id="minutes" class="number">00</span>
+                    <span class="label">Min.</span>
+                </div>
+                <div class="countdown-item">
+                    <span id="seconds" class="number">00</span>
+                    <span class="label">Seg.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NUESTRA HISTORIA -->
+    <section class="story-section section-padding">
+        <div class="container text-center">
+            <div class="story-box" data-aos="fade-up">
+                <i class="fa-solid fa-quote-left quote-icon"></i>
+                <p class="story-text">
+                    "Un amor que comenzó con una simple conversación, creció entre risas, viajes y cafés compartidos, y hoy se consolida en una promesa para siempre."
+                </p>
+                <span class="story-sign">S & A</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- CUÁNDO Y DÓNDE -->
+    <section class="locations-section section-padding">
+        <div class="container">
+            <span class="section-subtitle text-center d-block" data-aos="fade-up">Detalles del Evento</span>
+            <h2 class="section-title text-center" data-aos="fade-up" data-aos-delay="100">Cuándo y Dónde</h2>
+            
+            <div class="locations-grid">
+                <!-- Ceremonia -->
+                <div class="location-card" data-aos="fade-right" data-aos-delay="200">
+                    <div class="loc-icon-wrapper">
+                        <i class="fa-solid fa-church"></i>
+                    </div>
+                    <h3>Ceremonia Religiosa</h3>
+                    <p class="loc-time"><i class="fa-regular fa-clock"></i> 16:00 hrs</p>
+                    <p class="loc-name">Catedral Basílica Metropolitana</p>
+                    <p class="loc-address">Av. Independencia #100, Centro Histórico</p>
+                    <a href="https://maps.google.com" target="_blank" class="btn-location">
+                        <i class="fa-solid fa-map-location-dot"></i> Ver Mapa
+                    </a>
+                </div>
+
+                <!-- Recepción -->
+                <div class="location-card" data-aos="fade-left" data-aos-delay="200">
+                    <div class="loc-icon-wrapper">
+                        <i class="fa-solid fa-champagne-glasses"></i>
+                    </div>
+                    <h3>Recepción y Banquete</h3>
+                    <p class="loc-time"><i class="fa-regular fa-clock"></i> 18:30 hrs</p>
+                    <p class="loc-name">Jardín de Eventos "Las Terrazas"</p>
+                    <p class="loc-address">Carr. Nacional Km 12.5, Zona Campestre</p>
+                    <a href="https://maps.google.com" target="_blank" class="btn-location">
+                        <i class="fa-solid fa-map-location-dot"></i> Ver Mapa
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DRESS CODE (CÓDIGO DE VESTIMENTA) -->
+    <section class="dresscode-section section-padding">
+        <div class="container text-center" data-aos="fade-up">
+            <i class="fa-solid fa-user-tie dresscode-icon"></i>
+            <h2>Código de Vestimenta</h2>
+            <p class="dress-desc">Formal / Etiqueta Rigurosa</p>
+            <p class="dress-subtext">Agradecemos evitar el color blanco en la vestimenta de las damas.</p>
+        </div>
+    </section>
+
+    <!-- MESA DE REGALOS -->
+    <section class="gifts-section section-padding">
+        <div class="container text-center">
+            <span class="section-subtitle" data-aos="fade-up">Mesa de Regalos</span>
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Sugerencias para Obsequios</h2>
+            <p class="gifts-intro" data-aos="fade-up" data-aos-delay="200">
+                Tu presencia es nuestro mejor regalo, pero si deseas tener un detalle con nosotros, te compartimos nuestras opciones preferidas.
+            </p>
+            
+            <div class="gifts-grid" data-aos="fade-up" data-aos-delay="300">
+                <div class="gift-card">
+                    <i class="fa-solid fa-gift gift-item-icon"></i>
+                    <h4>Mesa de Regalos Liverpool</h4>
+                    <p>Evento: 50849202</p>
+                    <a href="https://www.liverpool.com.mx" target="_blank" class="btn-gift-link">Ir a la Mesa</a>
+                </div>
+                <div class="gift-card">
+                    <i class="fa-solid fa-building-columns gift-item-icon"></i>
+                    <h4>Transferencia / Efectivo</h4>
+                    <p>Banco: Banamex<br>CLABE: 0123 4567 8901 2345 67<br>A nombre de: Sofía Pérez</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERÍA DE FOTOS -->
+    <section class="gallery-section section-padding">
+        <div class="container text-center">
+            <span class="section-subtitle" data-aos="fade-up">Momentos</span>
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Nuestra Galería</h2>
+            
+            <!-- CSS Grid representing elegant frames -->
+            <div class="gallery-grid" data-aos="fade-up" data-aos-delay="200">
+                <div class="gallery-item item-1">
+                    <div class="gallery-frame"></div>
+                </div>
+                <div class="gallery-item item-2">
+                    <div class="gallery-frame"></div>
+                </div>
+                <div class="gallery-item item-3">
+                    <div class="gallery-frame"></div>
+                </div>
+                <div class="gallery-item item-4">
+                    <div class="gallery-frame"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONFIRMACIÓN RSVP -->
+    <section class="rsvp-section section-padding">
+        <div class="container">
+            <div class="rsvp-box" data-aos="fade-up">
+                <span class="section-subtitle text-center d-block">RSVP</span>
+                <h2 class="section-title text-center">Confirmación de Asistencia</h2>
+                <p class="rsvp-intro text-center">Por favor, confírmanos tu asistencia antes del 15 de Septiembre de 2026 para una mejor organización.</p>
+                
+                <form id="rsvpForm" class="rsvp-form">
+                    <div class="form-group">
+                        <label for="name">Nombre Completo</label>
+                        <input type="text" id="name" required placeholder="Escribe tu nombre">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="guests">Número de Acompañantes</label>
+                            <select id="guests">
+                                <option value="0">Solo yo</option>
+                                <option value="1">1 Acompañante</option>
+                                <option value="2">2 Acompañantes</option>
+                                <option value="3">3 Acompañantes</option>
+                                <option value="4">4 Acompañantes</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="status">¿Asistirás?</label>
+                            <select id="status">
+                                <option value="si">Sí, asistiré con gusto</option>
+                                <option value="no">No podré asistir</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mensaje para los Novios (Opcional)</label>
+                        <textarea id="message" rows="3" placeholder="Déjanos unas palabras bonitas..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn-submit">
+                        <i class="fa-brands fa-whatsapp"></i> Confirmar por WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="wedding-footer text-center">
+        <p class="footer-names">Sofía & Alejandro</p>
+        <p class="footer-thankyou">¡Te esperamos para celebrar nuestro gran amor!</p>
+    </footer>
+
+    <!-- AOS JS for Scroll Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>

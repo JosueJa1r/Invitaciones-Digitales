@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis XV Años - Valentina</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <!-- Style CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Dynamic Canvas for Glitter Particles -->
+    <canvas id="glitterCanvas"></canvas>
+
+    <!-- Audio Player Panel -->
+    <div class="audio-container">
+        <button id="musicBtn" class="music-btn" aria-label="Reproducir música">
+            <div class="music-waves">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <span class="music-text">Escuchar Canción</span>
+        </button>
+        <audio id="bgMusic" loop src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3"></audio>
+    </div>
+
+    <!-- HERO SECTION -->
+    <header class="hero-section">
+        <div class="hero-content" data-aos="zoom-in">
+            <p class="hero-pretitle">¡Estás Invitado a mis!</p>
+            <h1 class="main-title">XV Años</h1>
+            <p class="hero-name">Valentina</p>
+            <div class="date-badge">
+                <span>05 . Diciembre . 2026</span>
+            </div>
+            <div class="scroll-down-arrow">
+                <i class="fa-solid fa-angles-down"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- POEMA Y BIENVENIDA -->
+    <section class="poem-section section-padding">
+        <div class="container text-center">
+            <div class="poem-box" data-aos="fade-up">
+                <p class="poem-text">
+                    "Hoy empiezo a vivir una nueva etapa de mi vida, llena de ilusiones, sueños y alegrías. Doy gracias a Dios por permitirme cumplir este sueño y quiero que tú formes parte de esta noche mágica."
+                </p>
+                <div class="heart-divider">
+                    <i class="fa-solid fa-sparkles"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COUNTDOWN -->
+    <section class="countdown-section section-padding">
+        <div class="container text-center">
+            <h2 class="section-title" data-aos="fade-up">Faltan Sólo...</h2>
+            <div id="countdown" class="countdown-grid" data-aos="zoom-in" data-aos-delay="200">
+                <div class="countdown-item">
+                    <span id="days" class="number">00</span>
+                    <span class="label">Días</span>
+                </div>
+                <div class="countdown-item">
+                    <span id="hours" class="number">00</span>
+                    <span class="label">Horas</span>
+                </div>
+                <div class="countdown-item">
+                    <span id="minutes" class="number">00</span>
+                    <span class="label">Minutos</span>
+                </div>
+                <div class="countdown-item">
+                    <span id="seconds" class="number">00</span>
+                    <span class="label">Segundos</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PADRES Y PADRINOS -->
+    <section class="honors-section section-padding">
+        <div class="container">
+            <h2 class="section-title text-center" data-aos="fade-up">Con la Bendición de</h2>
+            <div class="honors-grid">
+                <!-- Padres -->
+                <div class="honors-card" data-aos="fade-right" data-aos-delay="100">
+                    <h3>Mis Padres</h3>
+                    <p class="honor-name">Carlos Ortega</p>
+                    <p class="honor-name">Mariana Silva</p>
+                </div>
+                <!-- Padrinos -->
+                <div class="honors-card" data-aos="fade-left" data-aos-delay="100">
+                    <h3>Mis Padrinos</h3>
+                    <p class="honor-name">Roberto Ortega</p>
+                    <p class="honor-name">Gabriela Ruiz</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ITINERARIO / LÍNEA DE TIEMPO -->
+    <section class="timeline-section section-padding">
+        <div class="container">
+            <h2 class="section-title text-center" data-aos="fade-up">Itinerario del Evento</h2>
+            
+            <div class="timeline" data-aos="fade-up" data-aos-delay="200">
+                <!-- Item 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <i class="fa-solid fa-church"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="time">18:00 hrs</span>
+                        <h4>Misa de Acción de Gracias</h4>
+                        <p>Acompáñame a dar gracias en la Parroquia de San Juan Bosco.</p>
+                    </div>
+                </div>
+                
+                <!-- Item 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <i class="fa-solid fa- champagne-glasses"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="time">20:00 hrs</span>
+                        <h4>Recepción e Ingreso</h4>
+                        <p>Brindis de bienvenida e ingreso de invitados al salón de eventos.</p>
+                    </div>
+                </div>
+                
+                <!-- Item 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <i class="fa-solid fa-crown"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="time">21:00 hrs</span>
+                        <h4>Vals de Gala y Coronación</h4>
+                        <p>El tradicional vals y coronación familiar.</p>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <i class="fa-solid fa-utensils"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="time">22:00 hrs</span>
+                        <h4>Cena de Gala</h4>
+                        <p>Disfrutaremos de una deliciosa cena de tres tiempos.</p>
+                    </div>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <i class="fa-solid fa-music"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="time">23:00 hrs</span>
+                        <h4>¡A Bailar!</h4>
+                        <p>Apertura de la pista de baile y DJ en vivo para festejar juntos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- UBICACIONES -->
+    <section class="locations-section section-padding">
+        <div class="container text-center">
+            <h2 class="section-title" data-aos="fade-up">¿Cómo Llegar?</h2>
+            
+            <div class="locations-grid">
+                <!-- Iglesia -->
+                <div class="location-card" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fa-solid fa-church loc-icon"></i>
+                    <h3>Ceremonia Religiosa</h3>
+                    <p class="loc-name">Parroquia de San Juan Bosco</p>
+                    <p class="loc-addr">Av. Central #400, Col. Bosques</p>
+                    <a href="https://maps.google.com" target="_blank" class="btn-action">
+                        <i class="fa-solid fa-location-arrow"></i> Ver Ubicación
+                    </a>
+                </div>
+
+                <!-- Salon -->
+                <div class="location-card" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fa-solid fa-hotel loc-icon"></i>
+                    <h3>Salón de Eventos "Crystal Palace"</h3>
+                    <p class="loc-name">Salón Principal A</p>
+                    <p class="loc-addr">Av. del Sol #1205, Zona Centro</p>
+                    <a href="https://maps.google.com" target="_blank" class="btn-action">
+                        <i class="fa-solid fa-location-arrow"></i> Ver Ubicación
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CÓDIGO DE VESTIMENTA -->
+    <section class="dresscode-section section-padding">
+        <div class="container text-center" data-aos="fade-up">
+            <div class="dress-box">
+                <i class="fa-solid fa-user-tie dress-main-icon"></i>
+                <h2>Código de Vestimenta</h2>
+                <div class="dress-details">
+                    <div class="dress-card">
+                        <i class="fa-solid fa-person-dress"></i>
+                        <span>Mujeres: Vestido de Cóctel / Largo</span>
+                    </div>
+                    <div class="dress-card">
+                        <i class="fa-solid fa-user-tie"></i>
+                        <span>Hombres: Traje Formal</span>
+                    </div>
+                </div>
+                <div class="color-avoid">
+                    <p><i class="fa-solid fa-circle-exclamation"></i> Agradecemos evitar vestir de color <strong>Gris Plata o Rosa Pastel</strong> (reservado para la quinceañera).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MESA DE REGALOS -->
+    <section class="gift-section section-padding">
+        <div class="container text-center">
+            <h2 class="section-title" data-aos="fade-up">Mesa de Regalos</h2>
+            <p class="gift-desc" data-aos="fade-up" data-aos-delay="100">
+                Tu presencia es lo más valioso. Si deseas hacerme un detalle, te sugiero las siguientes opciones:
+            </p>
+            <div class="gift-options" data-aos="fade-up" data-aos-delay="200">
+                <div class="gift-card">
+                    <i class="fa-solid fa-envelope gift-icon"></i>
+                    <h4>Lluvia de Sobres</h4>
+                    <p>Habrá un buzón en la recepción para sobres con regalo en efectivo.</p>
+                </div>
+                <div class="gift-card">
+                    <i class="fa-solid fa-cart-shopping gift-icon"></i>
+                    <h4>Mesa Amazon</h4>
+                    <p>Número de mesa: VALENTINAXV2026</p>
+                    <a href="https://www.amazon.com" target="_blank" class="btn-action-small">Ver Lista</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERÍA -->
+    <section class="gallery-section section-padding">
+        <div class="container text-center">
+            <h2 class="section-title" data-aos="fade-up">Book de Fotos</h2>
+            <div class="gallery-layout" data-aos="fade-up" data-aos-delay="150">
+                <div class="gal-img gal-img-1"></div>
+                <div class="gal-img gal-img-2"></div>
+                <div class="gal-img gal-img-3"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RSVP -->
+    <section class="rsvp-section section-padding">
+        <div class="container">
+            <div class="rsvp-form-container" data-aos="fade-up">
+                <h2 class="section-title text-center">Confirmar Asistencia</h2>
+                <p class="rsvp-desc text-center">Ayúdame a organizar de mejor manera mi fiesta. Confirma por favor antes del 15 de Noviembre.</p>
+                
+                <form id="rsvpForm" class="rsvp-form">
+                    <div class="form-group">
+                        <label for="name">Tu Nombre</label>
+                        <input type="text" id="name" required placeholder="Escribe tu nombre completo">
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="guests">Pases requeridos</label>
+                            <select id="guests">
+                                <option value="1">1 Pase</option>
+                                <option value="2">2 Pases</option>
+                                <option value="3">3 Pases</option>
+                                <option value="4">4 Pases</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="status">¿Asistirás?</label>
+                            <select id="status">
+                                <option value="si">¡Sí, iré a festejar!</option>
+                                <option value="no">No podré ir</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-submit">
+                        <i class="fa-brands fa-whatsapp"></i> Confirmar Asistencia
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="main-footer text-center">
+        <p class="footer-sign">Valentina</p>
+        <p class="footer-msg">¡Gracias por celebrar conmigo este inolvidable día!</p>
+    </footer>
+
+    <!-- AOS JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
